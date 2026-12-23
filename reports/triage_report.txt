@@ -1,0 +1,14 @@
+SOC LOG TRIAGE REPORT
+========================================
+Successful logins: 4
+Failed logins: 11
+Detection threshold: 3 failures
+
+SUSPICIOUS IP ADDRESSES
+----------------------------------------
+203.0.113.10 | Failed attempts: 5
+198.51.100.25 | Failed attempts: 3
+203.0.113.20 | Failed attempts: 3
+
+Note: Threshold alerts are indicators for investigation,
+not proof of malicious activity.
